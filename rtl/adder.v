@@ -1,4 +1,4 @@
-// version B
+// version A and version B merged
 module adder (
     input  [3:0] a,
     input  [3:0] b,
